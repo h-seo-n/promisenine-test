@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap");
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  background-color: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+/* 각 화면의 기본 스타일 */
+#start-page,
+#qna-page,
+#result-page {
+  display: none; /* 기본적으로 모든 페이지 숨김 */
+}
+#start-page.active,
+#qna-page.active,
+#result-page.active {
+  display: block; /* active 클래스가 있는 페이지만 보여줌 */
+}
+h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+.btn {
+  width: 100%;
+  padding: 15px 0;
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+.btn:hover {
+  opacity: 0.9;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+#start-btn,
+.result-btn {
+  background-color: #5a67d8;
+  color: white;
+}
+.answer-btn {
+  background-color: #e2e8f0;
+  color: #4a5568;
+}
+#shareBtn {
+  background: none;
+}
+
+#progress-bar {
+  width: 100%;
+  height: 10px;
+  background-color: #e2e8f0;
+  border-radius: 5px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+#progress {
+  width: 0%; /* JS로 너비 조절 */
+  height: 100%;
+  background-color: #5a67d8;
+  transition: width 0.3s;
+}
+#result-img {
+  max-width: 250px;
+  border-radius: 12px;
+  margin-top: 20px;
+}

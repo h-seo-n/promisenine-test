@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <title>Document</title>
+    <script
+      src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <!-- 시작 화면 -->
+      <section id="start-page" class="active">
+        <h1>나의 프로미스나인 최애 찾기</h1>
+        <p>
+          간단한 테스트를 통해<br />내 취향에 맞는 프로미스나인 최애 알아보기!
+        </p>
+        <button id="start-btn" class="btn">테스트 시작하기</button>
+      </section>
+
+      <!-- Q&A 화면 -->
+      <section id="qna-page">
+        <div id="progress-bar">
+          <div id="progress"></div>
+        </div>
+        <h2 id="question-title">질문</h2>
+        <div id="answer-box">
+          <!-- JS로 답변 버튼들이 추가될 영역 -->
+        </div>
+      </section>
+
+      <!-- 결과 화면 -->
+      <section id="result-page">
+        <h1>당신에게 맞는 멤버는...</h1>
+        <h2 id="result-title">결과 이름</h2>
+        <img
+          id="result-img"
+          src="https://placehold.co/250x250/5a67d8/FFF?text=Result"
+          alt="결과 이미지"
+          crossorigin="anonymous"
+        />
+        <p id="result-desc">결과 설명이 여기에 들어갑니다.</p>
+        <div class="row">
+          <button id="result-more" class="btn result-btn" onclick="">
+            멤버 더 알아보기
+          </button>
+          <button id="retry-btn" class="btn">테스트 다시 해보기</button>
+        </div>
+        <button id="shareBtn" class="shareBtn btn">테스트 결과 공유하기</button>
+      </section>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
